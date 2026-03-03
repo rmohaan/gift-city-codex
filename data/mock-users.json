@@ -1,0 +1,23 @@
+[
+  {
+    "id": "USR-1001",
+    "name": "Priya Sinha",
+    "email": "ops.admin@giftifsc.mock",
+    "role": "OPS_ADMIN",
+    "password": "Pass@1234"
+  },
+  {
+    "id": "USR-1002",
+    "name": "Rahul Mehta",
+    "email": "compliance.officer@giftifsc.mock",
+    "role": "COMPLIANCE_OFFICER",
+    "password": "Pass@1234"
+  },
+  {
+    "id": "USR-1003",
+    "name": "Emma Clarke",
+    "email": "rm.global@giftifsc.mock",
+    "role": "RELATIONSHIP_MANAGER",
+    "password": "Pass@1234"
+  }
+]
