@@ -160,9 +160,33 @@ done
 
 git commit -m "Move user-service files into services/user-service/"
 
+# Repeat for each service...
+```
+
+```bash
+In-case you don't want to retain the current git log history, go with the below approach,
+
+mkdir my-platform && cd my-platform && git init
+# Make an initial empty commit (required for read-tree to work)
+git commit --allow-empty -m "Initial monorepo commit"
+
+# === Service 1: rta-client-service ===
+git remote add rta-client-service <url>
+git fetch rta-client-service
+git read-tree --prefix=services/rta-client-service/ -u rta-client-service/main
+git commit -m "Import rta-client-service"
+git remote remove rta-client-service
+
+# === Service 2: frontend ===
+git remote add frontend <url>
+git fetch frontend
+git read-tree --prefix=services/frontend/ -u frontend/main
+git commit -m "Import frontend"
+git remote remove frontend
 
 # Repeat for each service...
 ```
+
 
 ---
 
