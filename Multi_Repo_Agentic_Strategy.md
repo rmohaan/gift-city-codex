@@ -144,6 +144,7 @@ git remote add user-service <url-of-user-service-repo>
 git fetch user-service
 git merge user-service/main --allow-unrelated-histories \
   --strategy-option theirs -m "Import user-service"
+mkdir -p services/user-service
 # Then move files into services/user-service/
 # Move regular (non-hidden) files/dirs, skipping "services"
 for item in *; do
